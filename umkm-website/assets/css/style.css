@@ -1,0 +1,14 @@
+body { background-color: var(--tertiary-color); }
+.logo { width: 42px; height: 42px; object-fit: cover; border-radius: 8px; }
+.hero-section { background-size: cover; background-position: center; }
+.section-title { font-weight: 700; color: var(--secondary-color); }
+.product-card { transition: transform .2s ease, box-shadow .2s ease; border-radius: 14px; overflow: hidden; }
+.product-card:hover { transform: translateY(-4px); box-shadow: 0 1rem 1.5rem rgba(0,0,0,.1)!important; }
+.product-image { height: 210px; object-fit: cover; }
+.btn-danger, .bg-danger { background-color: var(--primary-color)!important; border-color: var(--primary-color)!important; }
+.text-danger { color: var(--primary-color)!important; }
+.admin-sidebar .nav-link { border-radius: .5rem; }
+.admin-sidebar .nav-link:hover { background: rgba(255,255,255,.15); }
+@media (max-width: 768px) {
+  .product-image { height: 180px; }
+}
